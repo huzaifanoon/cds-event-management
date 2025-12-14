@@ -1,0 +1,8 @@
+BEFORE: 2025-12-11 09:02:00+00:00 type=<class 'datetime.datetime'> tz=UTC
+STRIPPING: New=2025-12-11 09:02:00 tz=None
+BEFORE: 2025-12-14 14:10:31.181035 type=<class 'datetime.datetime'> tz=None
+NO TZ INFO FOUND
+BEFORE: 2025-12-14 09:14:00+00:00 type=<class 'datetime.datetime'> tz=UTC
+STRIPPING: New=2025-12-14 09:14:00 tz=None
+BEFORE: 2025-12-18 10:31:00+00:00 type=<class 'datetime.datetime'> tz=UTC
+STRIPPING: New=2025-12-18 10:31:00 tz=None
